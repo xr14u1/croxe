@@ -1,0 +1,92 @@
+{
+  "developer": "Croxe",
+  "website": "https://about-croxe.vercel.app",
+  "about": "https://about-croxe.vercel.app/about",
+  "archive": "https://about-croxe.vercel.app/archive",
+  "github": "https://github.com/xr14u1",
+  "email": "xr14u1@gmail.com",
+  "specialties": [
+    "Telegram Bot Development",
+    "REST & Serverless APIs",
+    "Telegram Mini Apps",
+    "Web Utilities & PWAs",
+    "3D WebGL Interfaces"
+  ],
+  "projects": [
+    {
+      "name": "IG Monitor Bot",
+      "category": "Telegram Bot",
+      "url": "https://about-croxe.vercel.app/project/ig-monitor-bot"
+    },
+    {
+      "name": "TG Studio",
+      "category": "Telegram Bot",
+      "url": "https://about-croxe.vercel.app/project/tg-studio"
+    },
+    {
+      "name": "ThePrimeBots Directory",
+      "category": "Telegram Bot",
+      "url": "https://prime-bots.vercel.app/"
+    },
+    {
+      "name": "APIForge",
+      "category": "API & System",
+      "url": "https://about-croxe.vercel.app/archive"
+    },
+    {
+      "name": "TeraBox Streaming API",
+      "category": "API & System",
+      "url": "https://about-croxe.vercel.app"
+    },
+    {
+      "name": "Central Bot Config API",
+      "category": "API & System",
+      "url": "https://about-croxe.vercel.app"
+    },
+    {
+      "name": "MediaDrop Universal Engine",
+      "category": "API & System",
+      "url": "https://about-croxe.vercel.app/project/mediadrop"
+    },
+    {
+      "name": "Forma Image Studio",
+      "category": "Web Utility",
+      "url": "https://forma-image.vercel.app/"
+    },
+    {
+      "name": "Qraft QR Generator",
+      "category": "Web Utility",
+      "url": "https://about-croxe.vercel.app/project/qraft-qr"
+    },
+    {
+      "name": "Stylish Font Studio",
+      "category": "Mini App",
+      "url": "https://about-croxe.vercel.app/project/stylish-font-studio"
+    },
+    {
+      "name": "Telegram Sticker Hub 3D",
+      "category": "Mini App",
+      "url": "https://about-croxe.vercel.app/project/telegram-sticker-hub"
+    },
+    {
+      "name": "Resophic Music PWA",
+      "category": "Web & Audio PWA",
+      "url": "https://about-croxe.vercel.app/project/resophic-pwa"
+    },
+    {
+      "name": "Mahjong Rift",
+      "category": "Mini App",
+      "url": "https://about-croxe.vercel.app/project/mahjong-rift"
+    },
+    {
+      "name": "TeleStream VIP",
+      "category": "Mini App",
+      "url": "https://about-croxe.vercel.app/project/telestream-vip"
+    },
+    {
+      "name": "Bloxorz 3D Evolved",
+      "category": "3D WebGL",
+      "url": "https://about-croxe.vercel.app/project/bloxorz-3d"
+    }
+  ]
+}
