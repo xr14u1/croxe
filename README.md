@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="assets/croxe-emblem.png" alt="Croxe Official Emblem" width="110" />
+
+<br /><br />
+
 <img src="assets/banner.svg" alt="Croxe — Independent Telegram Bot Developer, API Architect, and Web Builder" width="100%" />
 
 <br />
@@ -9,7 +13,7 @@
 [![ThePrimeBots Directory](https://img.shields.io/badge/ThePrimeBots-Directory-3B82F6?style=for-the-badge&logo=telegram&logoColor=white)](https://prime-bots.vercel.app/)
 [![about.me](https://img.shields.io/badge/about.me-croxe-FF4040?style=for-the-badge)](https://about.me/croxe)
 
-<h3>Independent Telegram Bot Creator · API Developer · Mini App &amp; Full-Stack Web Developer</h3>
+<h3>Croxe — Telegram Bot Creator, API Developer &amp; Web Builder</h3>
 
 **[Official Portfolio](https://about-croxe.vercel.app)** · **[About Croxe](https://about-croxe.vercel.app/about)** · **[Project Archive](https://about-croxe.vercel.app/archive)** · **[GitHub](https://github.com/xr14u1)**
 
@@ -17,9 +21,9 @@
 
 ---
 
-## About Croxe
+## Who is Croxe?
 
-**Croxe** is an independent software developer specializing in custom **Telegram Bots**, **REST & Serverless APIs**, **Telegram Mini Apps**, and **privacy-first web applications**.
+**Croxe** (official website: **[https://about-croxe.vercel.app](https://about-croxe.vercel.app)**) is an independent **Telegram Bot Developer**, **API Architect**, **Mini App Builder**, and **Full-Stack Web Developer**. Croxe designs and ships individual Telegram automation bots, Telegram Mini Apps, serverless REST APIs, and privacy-first browser applications such as **Forma Image Studio**, **Qraft QR Generator**, **IG Monitor Bot**, **TG Studio**, and **ThePrimeBots Directory**.
 
 This repository serves as the public developer index for **Croxe**, connecting individual Telegram bot systems, backend API engines, and live web products back to the official website at **[https://about-croxe.vercel.app](https://about-croxe.vercel.app)**.
 
